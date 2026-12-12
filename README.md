@@ -1,28 +1,27 @@
 <div align="center">
-  <img src="https://vercel.app" alt="Typing SVG" />
+  <h1><code>[ SYSTEM ONLINE ]</code></h1>
+  <p><i>«Если не я, то кто?»</i></p>
 </div>
 
-```yaml
+<pre>
 user:
-  os: "Arch Linux btw"
-  wm: "Hyprland / i3"
-  shell: "zsh"
+  os:     "Arch Linux btw"
+  wm:     "Hyprland / i3"
+  shell:  "zsh"
   editor: "neovim"
 
 stack:
-  core: ["C++", "Go"]
-  focus: ["Systems Programming", "Backend", "Low-latency"]
-```
+  core:   ["C++", "Go"]
+  focus:  ["Systems Programming", "Backend", "Low-latency"]
+</pre>
 
 <div align="center">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://vercel.app" height="150" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="150" alt="Top Languages" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
 </div>
 
 <br/>
