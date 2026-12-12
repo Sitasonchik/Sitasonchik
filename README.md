@@ -1,16 +1,28 @@
-### "about"
+<div align="center">
+  <img src="https://vercel.app" alt="Typing SVG" />
+</div>
 
-Системный и бэкенд-разработчик. Пишу на **C++** и **Go**. Живу в **Arch Linux**.
+```yaml
+user:
+  os: "Arch Linux btw"
+  wm: "Hyprland / i3"
+  shell: "zsh"
+  editor: "neovim"
 
----
+stack:
+  core: ["C++", "Go"]
+  focus: ["Systems Programming", "Backend", "Low-latency"]
+```
 
-### `stack`
+<div align="center">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</div>
 
-![C++](https://shields.io)
-![Go](https://shields.io)
-![Arch Linux](https://shields.io)
-![Linux](https://shields.io)
-![Git](https://shields.io)
+<br/>
 
----
+<div align="center">
+  <img src="https://vercel.app" height="150" alt="GitHub Stats" />
+  <img src="https://vercel.app" height="150" alt="Top Languages" />
+</div>
 
+<br/>
